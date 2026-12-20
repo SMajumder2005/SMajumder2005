@@ -1,10 +1,10 @@
-# Souhardya Majumder | Digital VLSI, RTL Design & Hardware Engineering
+# Souhardya Majumder | Digital VLSI, Analog VLSI, RTL Design & Hardware Engineering
 
 **B.Tech, Electronics & Communication Engineering | NIT Durgapur (2022–2026) | CGPA 8.41/10**
 
-Hi, I'm Souhardya. I'm an ECE graduate from NIT Durgapur interested in digital hardware design, RTL development, functional verification and FPGA-based systems. My work so far spans Verilog-based design, processor architecture, AMBA bus protocols, FPGA development and the RTL-to-GDS-II flow, through internships at **C-DOT** and **Maven Silicon**, training at **NIELIT**, and self-paced projects.
+Hi, I'm Souhardya. I'm an ECE graduate from NIT Durgapur with strong foundations in digital logic, computer architecture, RTL design, and analog VLSI. My interests and work span Verilog/SystemVerilog RTL design, FSM design, functional verification, FPGA prototyping, the RTL-to-GDSII flow, and analog circuit/layout concepts—built through internships at **C-DOT**, **Maven Silicon**, **SURE ProEd**, training at **NIELIT**, and self-paced projects.
 
-I'm looking for entry-level opportunities in **Digital VLSI, RTL Design, Design Verification and FPGA / semiconductor hardware engineering**.
+I'm looking for entry-level opportunities in **Digital VLSI, Analog VLSI, RTL Design, Design Verification and FPGA / semiconductor hardware engineering**.
 
 📧 souhardya2005aps@gmail.com · 📞 +91 91631 50238 · 💼 [LinkedIn](https://www.linkedin.com/in/souhardya-majumder-431231251/) · 📍 New Delhi, India
 
@@ -12,27 +12,34 @@ I'm looking for entry-level opportunities in **Digital VLSI, RTL Design, Design 
 
 ## 🎯 Technical Focus
 
-- **Digital RTL Design:** combinational and sequential logic, FSMs, datapaths and control logic
-- **Design Verification:** RTL simulation, Verilog testbenches, functional verification, hardware debugging
-- **FPGA Development:** FPGA-based digital systems, timestamp acquisition, host interfacing (AXI DMA)
-- **Computer Architecture:** processor datapaths, instruction fetch/decode, ALU, register files
-- **SoC Interconnects:** AMBA APB/AHB protocols and bus-bridge design
-- **Digital VLSI:** CMOS fundamentals and the RTL-to-GDS-II design flow
+- **Digital RTL Design:** combinational and sequential logic, FSMs, FIFOs, arbitration, datapaths and control logic, low-power VLSI concepts
+- **Design Verification:** RTL simulation, Verilog testbenches, directed stimulus, assertion-based verification (SVA concepts), functional verification, regression debug, waveform analysis
+- **FPGA Development:** FPGA-based digital systems, timestamp acquisition, host interfacing (AXI DMA), Xilinx ZCU102 prototyping
+- **Computer Architecture:** processor datapaths, instruction fetch/decode, execute/write-back, ALU, register files, SoC/IP microarchitecture
+- **SoC Interconnects & Protocols:** AMBA APB/AHB, AXI4-Stream, AXI DMA, UART, SPI, I2C, CAN, Ethernet basics
+- **Digital & Analog VLSI:** CMOS fundamentals, RTL-to-GDSII flow, synthesis, STA, floorplanning, CTS, routing, DRC/LVS/antenna/density checks
+- **Analog Design & Layout:** CMOS devices, current mirrors, OPAMPs, comparators, LDOs, bandgap references, analog layout matching (common-centroid), symmetry, guard rings, shielding, floorplanning, placement & routing
+- **Device & Process Fundamentals:** MOS device modeling, TCAD process simulation, IC fabrication basics, layout-dependent effects, reliability effects (EM, IR drop, latchup, ESD, antenna)
 
 ## 🛠️ Skills
 
 | Area | Skills & Tools |
 |---|---|
-| HDL | Verilog, SystemVerilog |
-| Programming | Python, C, Embedded C, C++, TCL |
-| Digital Design | RTL design, FSMs, datapath and control logic |
-| Verification | RTL simulation, Verilog testbenches, functional verification, hardware debugging |
-| Protocols | AMBA APB / AHB |
-| FPGA | Xilinx Vivado |
-| VLSI Flow & EDA | Cadence Virtuoso, Yosys, OpenROAD, OpenSTA, Magic |
-| Other Tools | MATLAB, Simulink, Linux |
+| HDL | Verilog HDL, SystemVerilog |
+| Programming & Scripting | Python, Bash/Shell, C, C++, Embedded C, TCL, MATLAB, Simulink |
+| Digital Design & RTL | Digital logic, computer architecture, FSMs, FIFO/arbitration, RTL design, combinational & sequential circuit design, synthesis concepts, Static Timing Analysis (STA) concepts, CDC (Clock Domain Crossing), linting, DFT concepts |
+| Protocols & Interfaces | AMBA APB/AHB, AXI4-Stream, AXI DMA, UART, SPI, I2C, CAN, Ethernet basics |
+| Verification | SystemVerilog, Verilog testbenches, directed stimulus, assertion-based verification (SVA concepts), functional verification, test case development, regression debug, waveform viewers |
+| FPGA & Embedded | Xilinx Vivado, Xilinx Vitis, Xilinx ZCU102, FPGA basics, Embedded C, microcontrollers, hardware debugging and validation |
+| VLSI Flow & EDA Tools | Yosys, Qflow, OpenROAD, OpenSTA, Icarus Verilog, Magic, Cadence Virtuoso, Calibre/Assura/PVS concepts, Linux/UNIX, Git/GitHub |
+| Physical Design Flow | RTL-to-GDSII flow, floorplanning, clock tree synthesis (CTS), global & detailed routing, LEF file basics, signal integrity concepts (crosstalk, antenna effect), open-source EDA flow (Qflow) |
+| Physical Verification | DRC, LVS, antenna checks, density checks (concept-level exposure via Cadence/Calibre flows) |
+| Analog Fundamentals | CMOS devices, current mirrors, OPAMPs, comparators, LDOs, bandgap references |
+| Analog Layout | Matching (common-centroid), symmetry, guard rings, shielding, floorplanning, placement, routing |
+| Device & Fabrication | MOS device modeling, TCAD process simulation, IC fabrication basics, layout-dependent effects, reliability effects (EM, IR drop, latchup, ESD, antenna) |
+| Other Tools | Linux, MATLAB, Simulink |
 
-*Currently deepening SystemVerilog, verification methodology and the digital implementation flow.*
+*Currently deepening SystemVerilog, verification methodology (UVM), analog VLSI, and the digital implementation flow.*
 
 ---
 
@@ -101,8 +108,18 @@ A modular RISC-V processor core in Verilog covering fetch, decode, execute and w
 
 Designed an AI-inspired traffic signal controller in Verilog HDL using Finite State Machines, with state-transition and signal-timing logic verified through RTL simulation using Verilog testbenches.
 
-🔗 [Repository: Traffic Signal Controller] (https://github.com/SMajumder2005/Smart-Traffic-Controller) · [Project completion certficate (PDF)](https://www.elevanceskills.com/certificates/6ade4bd06853d8886ca19186)
+🔗 [Repository: Traffic Signal Controller](https://github.com/SMajumder2005/Smart-Traffic-Controller) · [Project completion certificate (PDF)](https://www.elevanceskills.com/certificates/6ade4bd06853d8886ca19186)
 
+---
+
+## 🧪 Integrated VLSI Designing Internship — SURE ProEd (A Unit of SURE Trust)
+
+**7 Nov '26 – Till (Ongoing) | Selected through a competitive written test and technical interview for a 6-month intensive internship covering the end-to-end RTL-to-GDSII and analog VLSI design flow.**
+
+- **Front-End Design & Verification:** Verilog RTL design, Clock Domain Crossing (CDC), linting, TCL scripting, and verification using SystemVerilog & UVM.
+- **Synthesis, DFT & Physical Design:** Logical/physical synthesis, constraints, LEC, Static Timing Analysis (STA), Place & Route (PAR), and Physical Verification (PV).
+- **Analog & Device Modeling:** Analog layout (MOSFETs, R/C, interdigitization, common-centroid matching), reliability effects (EM, IR drop, latchup, ESD, antenna), and MOS device modeling/TCAD process simulation.
+- **Capstone Project:** Completing a 4-week specialized industry elective project (RTL / Verification / Synthesis & DFT / PD / AMS).
 
 ---
 
@@ -118,7 +135,7 @@ Designed an AI-inspired traffic signal controller in Verilog HDL using Finite St
 - JEE Advanced 2022: **Rank 20,524**
 - WBJEE 2022: **Rank 1,494**
 
-**Relevant coursework:** Digital Electronics, Digital System Design, Computer Architecture, Microprocessors & Microcontrollers, VLSI Design Fundamentals, Analog IC Design, CMOS Fundamentals
+**Relevant coursework:** Digital Electronics, Digital System Design, Computer Architecture, Microprocessors & Microcontrollers, VLSI Design Fundamentals, Analog IC Design, CMOS Fundamentals, Signal & Systems, Operating Systems, Data Structures
 
 *Academic marksheets and degree certificate are available on request.*
 
@@ -128,6 +145,7 @@ Designed an AI-inspired traffic signal controller in Verilog HDL using Finite St
 
 | Programme | Provider | When | Certificate |
 |---|---|---|---|
+| Integrated VLSI Designing Internship (RTL-to-GDSII & Analog VLSI) | SURE ProEd (A Unit of SURE Trust) | **7 Nov '26 – Till (Ongoing)** · selected via written test & technical interview | _To be added_ |
 | Internship on VLSI Design Flow (RTL to GDS-II) | NIELIT Noida | Apr–May 2026 | [View](https://tinyurl.com/y9cees3p) |
 | Internship (Time-to-Digital Converter for Single-Photon OTDR) | C-DOT (Govt. of India), Delhi | Jun–Jul 2025 | [View](https://tinyurl.com/2e7fvfdt) |
 | Internship (APB–AHB Bridge) | Maven Silicon | May–Jun 2024 | [View](https://tinyurl.com/d7au9n2n) |
@@ -144,6 +162,7 @@ Designed an AI-inspired traffic signal controller in Verilog HDL using Finite St
 - SystemVerilog-based design verification, constrained-random testing and functional coverage
 - Universal Verification Methodology (UVM)
 - Synthesis, timing constraints and static timing analysis
+- Analog layout, device modeling, and mixed-signal design concepts
 - Well-documented projects with reproducible simulation steps and results
 
 These are learning goals, not a claim of equal proficiency in every area.
@@ -157,4 +176,4 @@ These are learning goals, not a claim of equal proficiency in every area.
 - **Email:** souhardya2005aps@gmail.com
 - **Phone:** +91 91631 50238
 
-I welcome opportunities to learn and contribute to digital hardware design, verification and semiconductor engineering.
+I welcome opportunities to learn and contribute to digital hardware design, analog/mixed-signal design, verification and semiconductor engineering.
