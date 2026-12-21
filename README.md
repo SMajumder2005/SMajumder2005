@@ -129,9 +129,9 @@ Designed an AI-inspired traffic signal controller in Verilog HDL using Finite St
 
 - CGPA: **8.41 / 10**
 - Class XII (CBSE, 2022): 94.8% · Class X (CBSE, 2020): 95.6%
-- GATE 2026 (ECE): **Score 625 · Percentile 98.35 · AIR 1577** — [Scorecard](https://tinyurl.com/ymby8cd7)
+- GATE 2026 (ECE): **Score 625 · Percentile 98.35 · AIR 1577**
 - PGEE 2026: **Rank 13**
-- JEE Main 2022: **Percentile 98.38 · Rank 14,792** — [Scorecard](https://tinyurl.com/ttasew7p)
+- JEE Main 2022: **Percentile 98.38 · Rank 14,792**
 - JEE Advanced 2022: **Rank 20,524**
 - WBJEE 2022: **Rank 1,494**
 
