@@ -1,6 +1,6 @@
 # Souhardya Majumder | Digital VLSI, Analog VLSI, RTL Design & Hardware Engineering
 
-**B.Tech, Electronics & Communication Engineering | NIT Durgapur (2022–2026) | CGPA 8.41/10**
+**B.Tech, Electronics & Communication Engineering | NIT Durgapur (2022–2026) | CGPA 8.41/10 | Two Times GATE Qualified**
 
 Hi, I'm Souhardya. I'm an ECE graduate from NIT Durgapur with strong foundations in digital logic, computer architecture, RTL design, and analog VLSI. My interests and work span Verilog/SystemVerilog RTL design, FSM design, functional verification, FPGA prototyping, the RTL-to-GDSII flow, and analog circuit/layout concepts—built through internships at **C-DOT**, **Maven Silicon**, **SURE ProEd**, training at **NIELIT**, and self-paced projects.
 
@@ -129,7 +129,7 @@ Designed an AI-inspired traffic signal controller in Verilog HDL using Finite St
 
 - CGPA: **8.41 / 10**
 - Class XII (CBSE, 2022): 94.8% · Class X (CBSE, 2020): 95.6%
-- GATE 2026 (ECE): **Score 625 · Percentile 98.35 · AIR 1577**
+- **Two Times GATE Qualified**: GATE 2026 (ECE): **Score 625 · Percentile 98.35 · AIR 1577**
 - PGEE 2026: **Rank 13**
 - JEE Main 2022: **Percentile 98.38 · Rank 14,792**
 - JEE Advanced 2022: **Rank 20,524**
